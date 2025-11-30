@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Mon Site Personnel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">WOG</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="competences.html">Compétences</a></li>
+                    <li><a href="experiences.html">Expériences</a></li>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="manifestations.html">Manifestations</a></li>
+                    <li><a href="passions.html">Passions</a></li>
+                    <li><a href="quizz.html">Quizz</a></li>
+                    <li><a href="temoignages.html">Témoignages</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Bienvenue sur mon site personnel</h2>
+                <p class="subtitle">Découvrez mon parcours, mes compétences et mes passions</p>
+                <div class="hero-image">
+                    <div class="avatar-placeholder">
+                        <!-- <span>👤</span> -->
+                        <img src="assets/profile-pic.png" alt="Avatar de Wassim Ouled El Gabsi" style="width: 150px; height: 150px; border-radius: 50%;">
+
+                    </div>
+                </div>
+                <h2>WASSIM OULED EL GABSI </h2>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container">
+                <h2>Biographie</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            Bonjour et bienvenue sur mon site personnel ! Je suis étudiant en Technologies de l'Information 
+                            et de la Communication, spécialisé en Internet des Objets (IoT). Passionné par l'innovation 
+                            technologique, je me consacre au développement de solutions connectées et intelligentes qui 
+                            transforment notre quotidien.
+                        </p>
+                        <p>
+                            Mon parcours académique m'a permis d'acquérir une solide expertise dans plusieurs domaines : 
+                            le développement embarqué avec Arduino et ESP32, le développement mobile avec Flutter, le 
+                            développement web avec React.js et PHP, ainsi que la maîtrise des protocoles IoT comme LoRa 
+                            et MQTT. Ces compétences techniques sont complétées par une expérience professionnelle en 
+                            tant que spécialiste support technique dans les systèmes de détection incendie.
+                        </p>
+                        <p>
+                            Au-delà de mes études, j'ai réalisé plusieurs projets significatifs qui démontrent ma capacité 
+                            à concevoir et implémenter des solutions technologiques complexes. Parmi ceux-ci, citons la 
+                            surveillance de serres via LoRa, un système de gestion des notes, et la création d'un robot 
+                            suiveur de ligne. Ces projets illustrent ma passion pour l'innovation et mon engagement dans 
+                            l'apprentissage continu.
+                        </p>
+                        <p>
+                            Ce site web a été développé dans le cadre du module Programmation Web 1, mettant en pratique 
+                            les langages fondamentaux du web : HTML5, CSS3 et JavaScript. Il reflète mon approche 
+                            professionnelle, structurée et orientée vers l'excellence technique.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-links" style="background-color: var(--light-color);">
+            <div class="container">
+                <h2>Informations principales</h2>
+                <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                    <div class="card">
+                        <h3>🎓 Formation</h3>
+                        <p><strong>Technologies de l'Information et de la Communication</strong></p>
+                        <p>Spécialisation : Internet des Objets (IoT)</p>
+                    </div>
+                    <div class="card">
+                        <h3>💼 Profession</h3>
+                        <p><strong>Spécialiste Support Technique</strong></p>
+                        <p>Systèmes de détection incendie</p>
+                    </div>
+                    <div class="card">
+                        <h3>🔧 Domaines d'expertise</h3>
+                        <p>Développement embarqué, mobile, web</p>
+                        <p>Protocoles IoT (LoRa, MQTT)</p>
+                    </div>
+                    <div class="card">
+                        <h3>📍 Localisation</h3>
+                        <p>Sfax, Tunisie</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-links">
+            <div class="container">
+                <h2>Réseaux sociaux</h2>
+                <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 2rem;">
+                    <a href="https://linkedin.com/in/votre-profil" target="_blank" class="btn" style="text-decoration: none;">
+                        💼 LinkedIn
+                    </a>
+                    <a href="https://github.com/votre-profil" target="_blank" class="btn" style="text-decoration: none;">
+                        💻 GitHub
+                    </a>
+                    <a href="https://twitter.com/votre-profil" target="_blank" class="btn" style="text-decoration: none;">
+                        🐦 Twitter
+                    </a>
+                    <a href="https://facebook.com/votre-profil" target="_blank" class="btn" style="text-decoration: none;">
+                        📘 Facebook
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-links" style="background-color: var(--light-color);">
+            <div class="container">
+                <h2>Explorez mon site</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>📚 Parcours</h3>
+                        <p>Mon parcours académique en TIC spécialisé IoT</p>
+                        <a href="parcours.html" class="btn">En savoir plus</a>
+                    </div>
+                    <div class="card">
+                        <h3>💻 Compétences</h3>
+                        <p>Mes compétences techniques (Arduino, ESP32, Flutter, React.js, PHP, LoRa, MQTT)</p>
+                        <a href="competences.html" class="btn">En savoir plus</a>
+                    </div>
+                    <div class="card">
+                        <h3>💼 Expériences</h3>
+                        <p>Support technique détection incendie et stages</p>
+                        <a href="experiences.html" class="btn">En savoir plus</a>
+                    </div>
+                    <div class="card">
+                        <h3>🚀 Projets</h3>
+                        <p>Projets académiques et personnels (serres LoRa, robot suiveur, etc.)</p>
+                        <a href="projets.html" class="btn">En savoir plus</a>
+                    </div>
+                    <div class="card">
+                        <h3>🏆 Manifestations</h3>
+                        <p>Certifications et activités universitaires</p>
+                        <a href="manifestations.html" class="btn">En savoir plus</a>
+                    </div>
+                    <div class="card">
+                        <h3>🎨 Passions</h3>
+                        <p>Mes centres d'intérêt et activités sportives</p>
+                        <a href="passions.html" class="btn">En savoir plus</a>
+                    </div>
+                    <div class="card">
+                        <h3>🧩 Quizz</h3>
+                        <p>Testez vos connaissances avec mon quizz interactif</p>
+                        <a href="quizz.html" class="btn">Jouer</a>
+                    </div>
+                    <div class="card">
+                        <h3>💬 Témoignages</h3>
+                        <p>Mes impressions sur l'IIT</p>
+                        <a href="temoignages.html" class="btn">Lire</a>
+                    </div>
+                    <div class="card">
+                        <h3>📧 Contact</h3>
+                        <p>Contactez-moi via le formulaire</p>
+                        <a href="contact.html" class="btn">Me contacter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 WASSIM OULED EL GABSI - Tous droits réservés</p>
+            <p>Projet réalisé dans le cadre du module Programmation Web 1</p>
+        </div>
+    </footer>
+</body>
+</html>
+

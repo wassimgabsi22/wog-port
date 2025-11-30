@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizz - Mon Site Personnel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">WOG</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="competences.html">Compétences</a></li>
+                    <li><a href="experiences.html">Expériences</a></li>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="manifestations.html">Manifestations</a></li>
+                    <li><a href="passions.html">Passions</a></li>
+                    <li><a href="quizz.html" class="active">Quizz</a></li>
+                    <li><a href="temoignages.html">Témoignages</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Quizz Interactif</h1>
+                <p>Testez vos connaissances sur le développement web</p>
+            </div>
+        </section>
+
+        <section class="quizz-section">
+            <div class="container">
+                <div class="quizz-container">
+                    <div class="quizz-header">
+                        <h2>Quizz sur l'Internet des Objets (IoT)</h2>
+                        <p>Testez vos connaissances sur les technologies IoT, les systèmes embarqués et les protocoles de communication</p>
+                    </div>
+
+                    <div class="quizz-progress">
+                        <div class="quizz-progress-bar" id="progressBar"></div>
+                    </div>
+
+                    <div id="quizzContent">
+                        <!-- Le contenu du quizz sera généré par JavaScript -->
+                    </div>
+
+                    <div class="quizz-controls" id="quizzControls" style="display: none;">
+                        <button class="btn" id="prevBtn" onclick="previousQuestion()">Question précédente</button>
+                        <button class="btn btn-secondary" id="nextBtn" onclick="nextQuestion()">Question suivante</button>
+                        <button class="btn" id="submitBtn" onclick="submitQuizz()" style="display: none;">Voir les résultats</button>
+                    </div>
+
+                    <div id="quizzResults" style="display: none;">
+                        <div class="quizz-results">
+                            <h2>Résultats du Quizz</h2>
+                            <div class="score" id="scoreDisplay"></div>
+                            <p class="score-message" id="scoreMessage"></p>
+                            <button class="btn btn-secondary" onclick="restartQuizz()">Recommencer le quizz</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 WASSIM OULED EL GABSI - Tous droits réservés</p>
+            <p>Projet réalisé dans le cadre du module Programmation Web 1</p>
+        </div>
+    </footer>
+
+    <script src="quizz.js"></script>
+</body>
+</html>
+

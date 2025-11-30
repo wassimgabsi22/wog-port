@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets - Mon Site Personnel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">WOG</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="competences.html">Compétences</a></li>
+                    <li><a href="experiences.html">Expériences</a></li>
+                    <li><a href="projets.html" class="active">Projets</a></li>
+                    <li><a href="manifestations.html">Manifestations</a></li>
+                    <li><a href="passions.html">Passions</a></li>
+                    <li><a href="quizz.html">Quizz</a></li>
+                    <li><a href="temoignages.html">Témoignages</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Mes Projets</h1>
+                <p>Projets académiques et personnels réalisés</p>
+            </div>
+        </section>
+
+        <section class="experiences-section">
+            <div class="container">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3 class="experience-title">Surveillance de Serres via LoRa</h3>
+                            <p class="experience-company">Projet Académique - IoT</p>
+                        </div>
+                        <span class="experience-date">2024</span>
+                    </div>
+                    <div class="experience-description">
+                        <p>
+                            Développement d'un système complet de surveillance et de monitoring de serres agricoles 
+                            utilisant la technologie LoRa pour la transmission de données longue portée. Le système 
+                            permet de collecter en temps réel les données environnementales (température, humidité, 
+                            luminosité) et de les transmettre à une plateforme de visualisation.
+                        </p>
+                        <p><strong>Objectifs du projet :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Surveillance à distance des conditions environnementales des serres</li>
+                            <li>Transmission fiable des données sur de longues distances (plusieurs kilomètres)</li>
+                            <li>Visualisation des données en temps réel via une interface web</li>
+                            <li>Alertes automatiques en cas de conditions critiques</li>
+                        </ul>
+                        <p><strong>Méthodes et outils employés :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li><strong>Matériel :</strong> ESP32, modules LoRa (SX1278), capteurs DHT22, capteurs de luminosité</li>
+                            <li><strong>Protocole :</strong> LoRaWAN pour la communication longue portée</li>
+                            <li><strong>Backend :</strong> Node.js avec serveur MQTT pour la réception des données</li>
+                            <li><strong>Frontend :</strong> React.js pour l'interface de visualisation</li>
+                            <li><strong>Base de données :</strong> MongoDB pour le stockage historique des données</li>
+                            <li><strong>Visualisation :</strong> Graphiques en temps réel avec Chart.js</li>
+                        </ul>
+                        <p><strong>Résultats :</strong> Système fonctionnel capable de surveiller jusqu'à 10 serres simultanément 
+                        avec une portée de transmission de 5 km en zone rurale. Interface web intuitive permettant le monitoring 
+                        en temps réel et l'historique des données.</p>
+                    </div>
+                    <div class="experience-tags">
+                        <span class="tag">ESP32</span>
+                        <span class="tag">LoRa</span>
+                        <span class="tag">MQTT</span>
+                        <span class="tag">React.js</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">IoT</span>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3 class="experience-title">Système de Gestion des Notes</h3>
+                            <p class="experience-company">Projet Académique - Application Web</p>
+                        </div>
+                        <span class="experience-date">2024</span>
+                    </div>
+                    <div class="experience-description">
+                        <p>
+                            Développement d'une application web complète de gestion des notes pour les établissements 
+                            éducatifs. Le système permet aux enseignants de saisir et gérer les notes des étudiants, 
+                            aux étudiants de consulter leurs résultats, et aux administrateurs de gérer les utilisateurs 
+                            et les matières.
+                        </p>
+                        <p><strong>Objectifs du projet :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Centralisation de la gestion des notes académiques</li>
+                            <li>Interface intuitive pour les différents types d'utilisateurs</li>
+                            <li>Calcul automatique des moyennes et statistiques</li>
+                            <li>Génération de rapports et bulletins</li>
+                        </ul>
+                        <p><strong>Méthodes et outils employés :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li><strong>Frontend :</strong> React.js avec Material-UI pour l'interface utilisateur</li>
+                            <li><strong>Backend :</strong> PHP avec architecture MVC</li>
+                            <li><strong>Base de données :</strong> MySQL pour le stockage des données</li>
+                            <li><strong>Authentification :</strong> Système de rôles (Admin, Enseignant, Étudiant)</li>
+                            <li><strong>API REST :</strong> Communication entre frontend et backend</li>
+                            <li><strong>Génération de PDF :</strong> Bibliothèque jsPDF pour les bulletins</li>
+                        </ul>
+                        <p><strong>Fonctionnalités principales :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Saisie et modification des notes par les enseignants</li>
+                            <li>Consultation des notes et calcul des moyennes par les étudiants</li>
+                            <li>Gestion des utilisateurs, matières et classes par les administrateurs</li>
+                            <li>Génération automatique de bulletins de notes</li>
+                            <li>Statistiques et graphiques de performance</li>
+                        </ul>
+                        <p><strong>Résultats :</strong> Application web fonctionnelle testée avec succès dans un contexte 
+                        académique, facilitant la gestion des notes pour plus de 200 étudiants.</p>
+                    </div>
+                    <div class="experience-tags">
+                        <span class="tag">React.js</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">REST API</span>
+                        <span class="tag">Material-UI</span>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3 class="experience-title">Robot Suiveur de Ligne</h3>
+                            <p class="experience-company">Projet Personnel - Robotique</p>
+                        </div>
+                        <span class="experience-date">2023</span>
+                    </div>
+                    <div class="experience-description">
+                        <p>
+                            Conception et réalisation d'un robot autonome capable de suivre une ligne noire sur un 
+                            fond blanc. Le robot utilise des capteurs infrarouges pour détecter la ligne et ajuster 
+                            sa trajectoire en temps réel. Projet combinant électronique, programmation embarquée et 
+                            mécanique.
+                        </p>
+                        <p><strong>Objectifs du projet :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Création d'un robot autonome fonctionnel</li>
+                            <li>Implémentation d'un algorithme de suivi de ligne efficace</li>
+                            <li>Optimisation de la vitesse et de la précision du suivi</li>
+                            <li>Apprentissage de la robotique embarquée</li>
+                        </ul>
+                        <p><strong>Méthodes et outils employés :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li><strong>Microcontrôleur :</strong> Arduino Uno pour le contrôle du robot</li>
+                            <li><strong>Capteurs :</strong> 5 capteurs infrarouges (QTR-8A) pour la détection de ligne</li>
+                            <li><strong>Moteurs :</strong> 2 moteurs DC avec réducteurs pour la propulsion</li>
+                            <li><strong>Contrôleur :</strong> Pont en H (L298N) pour le contrôle des moteurs</li>
+                            <li><strong>Algorithme :</strong> PID (Proportionnel, Intégral, Dérivé) pour le contrôle de trajectoire</li>
+                            <li><strong>Programmation :</strong> C++ avec bibliothèque Arduino</li>
+                            <li><strong>Calibration :</strong> Système de calibration automatique des capteurs</li>
+                        </ul>
+                        <p><strong>Fonctionnalités :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Détection précise de la ligne noire avec 5 capteurs IR</li>
+                            <li>Suivi de ligne à vitesse variable (jusqu'à 0.5 m/s)</li>
+                            <li>Gestion des virages serrés et des intersections</li>
+                            <li>Calibration automatique au démarrage</li>
+                            <li>Indicateurs LED pour le statut du robot</li>
+                        </ul>
+                        <p><strong>Résultats :</strong> Robot fonctionnel capable de suivre une ligne complexe avec virages 
+                        à 90° et intersections, avec une précision de suivi de 95%. Participation réussie à une compétition 
+                        de robots suiveurs de ligne.</p>
+                    </div>
+                    <div class="experience-tags">
+                        <span class="tag">Arduino</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Robotique</span>
+                        <span class="tag">Capteurs IR</span>
+                        <span class="tag">PID</span>
+                        <span class="tag">Électronique</span>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3 class="experience-title">Application Mobile de Gestion de Tâches</h3>
+                            <p class="experience-company">Projet Personnel - Mobile</p>
+                        </div>
+                        <span class="experience-date">2023</span>
+                    </div>
+                    <div class="experience-description">
+                        <p>
+                            Développement d'une application mobile cross-platform de gestion de tâches (todo list) 
+                            avec synchronisation cloud. L'application permet de créer, organiser et suivre des tâches 
+                            avec des fonctionnalités avancées comme les catégories, les rappels et la synchronisation 
+                            multi-appareils.
+                        </p>
+                        <p><strong>Méthodes et outils employés :</strong></p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li><strong>Framework :</strong> Flutter pour le développement cross-platform</li>
+                            <li><strong>Langage :</strong> Dart</li>
+                            <li><strong>Backend :</strong> Firebase (Firestore, Authentication)</li>
+                            <li><strong>Gestion d'état :</strong> Provider</li>
+                            <li><strong>Stockage local :</strong> SharedPreferences et Hive</li>
+                        </ul>
+                        <p><strong>Fonctionnalités :</strong> Création/édition/suppression de tâches, catégories personnalisées, 
+                        rappels avec notifications, synchronisation cloud, mode sombre, recherche et filtres.</p>
+                    </div>
+                    <div class="experience-tags">
+                        <span class="tag">Flutter</span>
+                        <span class="tag">Dart</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">Mobile</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 WASSIM OULED EL GABSI - Tous droits réservés</p>
+            <p>Projet réalisé dans le cadre du module Programmation Web 1</p>
+        </div>
+    </footer>
+</body>
+</html>
+

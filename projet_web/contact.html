@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mon Site Personnel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">WOG</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="competences.html">Compétences</a></li>
+                    <li><a href="experiences.html">Expériences</a></li>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="manifestations.html">Manifestations</a></li>
+                    <li><a href="passions.html">Passions</a></li>
+                    <li><a href="quizz.html">Quizz</a></li>
+                    <li><a href="temoignages.html">Témoignages</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contactez-moi</h1>
+                <p>N'hésitez pas à me contacter pour toute question ou opportunité</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-form">
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div id="formMessage" class="form-message"></div>
+
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required 
+                                   placeholder="Votre nom complet" 
+                                   minlength="2" maxlength="50">
+                            <small>Entre 2 et 50 caractères</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Adresse e-mail *</label>
+                            <input type="email" id="email" name="email" required 
+                                   placeholder="votre.email@exemple.com">
+                            <small>Format d'e-mail valide requis</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Sujet *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="question">Question générale</option>
+                                <option value="collaboration">Proposition de collaboration</option>
+                                <option value="emploi">Opportunité d'emploi</option>
+                                <option value="projet">Proposition de projet</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required 
+                                      placeholder="Votre message..." 
+                                      minlength="10" maxlength="1000"></textarea>
+                            <small>Entre 10 et 1000 caractères</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                Je souhaite recevoir des mises à jour sur vos projets
+                            </label>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="reset" class="btn btn-secondary">Réinitialiser</button>
+                            <button type="submit" class="btn">Envoyer le message</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div style="margin-top: 3rem; text-align: center; padding: 2rem; background: var(--light-color); border-radius: 10px;">
+                    <h2 style="margin-bottom: 1rem; color: var(--primary-color);">Autres moyens de contact</h2>
+                    <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                        <div>
+                            <strong>📧 E-mail :</strong>
+                            <p>gabsiwassim194@gmail.com</p>
+                        </div>
+                        <div>
+                            <strong>📱 Téléphone :</strong>
+                            <p>+216 53623133</p>
+                        </div>
+                        <div>
+                            <strong>📍 Localisation :</strong>
+                            <p>Tunisie,Sfax</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 WASSIM OULED EL GABSI - Tous droits réservés</p>
+            <p>Projet réalisé dans le cadre du module Programmation Web 1</p>
+        </div>
+    </footer>
+
+    <script>
+        // Gestion de la soumission du formulaire
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Récupérer les valeurs du formulaire
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value.trim();
+            const newsletter = document.getElementById('newsletter').checked;
+            
+            // Validation
+            if (!validateForm(name, email, subject, message)) {
+                return;
+            }
+            
+            // Afficher un message de succès (simulation)
+            const formMessage = document.getElementById('formMessage');
+            formMessage.className = 'form-message success';
+            formMessage.textContent = '✅ Message envoyé avec succès ! Je vous répondrai dans les plus brefs délais.';
+            formMessage.style.display = 'block';
+            
+            // Réinitialiser le formulaire après 3 secondes
+            setTimeout(() => {
+                document.getElementById('contactForm').reset();
+                formMessage.style.display = 'none';
+            }, 5000);
+            
+            // Dans un vrai projet, vous enverriez les données à un serveur
+            console.log('Données du formulaire:', {
+                name,
+                email,
+                subject,
+                message,
+                newsletter
+            });
+        }
+        
+        // Validation du formulaire
+        function validateForm(name, email, subject, message) {
+            const formMessage = document.getElementById('formMessage');
+            
+            // Validation du nom
+            if (name.length < 2 || name.length > 50) {
+                formMessage.className = 'form-message error';
+                formMessage.textContent = '❌ Le nom doit contenir entre 2 et 50 caractères.';
+                formMessage.style.display = 'block';
+                return false;
+            }
+            
+            // Validation de l'email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                formMessage.className = 'form-message error';
+                formMessage.textContent = '❌ Veuillez entrer une adresse e-mail valide.';
+                formMessage.style.display = 'block';
+                return false;
+            }
+            
+            // Validation du sujet
+            if (!subject) {
+                formMessage.className = 'form-message error';
+                formMessage.textContent = '❌ Veuillez sélectionner un sujet.';
+                formMessage.style.display = 'block';
+                return false;
+            }
+            
+            // Validation du message
+            if (message.length < 10 || message.length > 1000) {
+                formMessage.className = 'form-message error';
+                formMessage.textContent = '❌ Le message doit contenir entre 10 et 1000 caractères.';
+                formMessage.style.display = 'block';
+                return false;
+            }
+            
+            return true;
+        }
+        
+        // Validation en temps réel
+        document.addEventListener('DOMContentLoaded', function() {
+            const nameInput = document.getElementById('name');
+            const emailInput = document.getElementById('email');
+            const messageInput = document.getElementById('message');
+            
+            // Validation du nom
+            nameInput.addEventListener('input', function() {
+                if (this.value.length > 0 && (this.value.length < 2 || this.value.length > 50)) {
+                    this.setCustomValidity('Le nom doit contenir entre 2 et 50 caractères.');
+                } else {
+                    this.setCustomValidity('');
+                }
+            });
+            
+            // Validation de l'email
+            emailInput.addEventListener('input', function() {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (this.value.length > 0 && !emailRegex.test(this.value)) {
+                    this.setCustomValidity('Veuillez entrer une adresse e-mail valide.');
+                } else {
+                    this.setCustomValidity('');
+                }
+            });
+            
+            // Validation du message
+            messageInput.addEventListener('input', function() {
+                if (this.value.length > 0 && (this.value.length < 10 || this.value.length > 1000)) {
+                    this.setCustomValidity('Le message doit contenir entre 10 et 1000 caractères.');
+                } else {
+                    this.setCustomValidity('');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
